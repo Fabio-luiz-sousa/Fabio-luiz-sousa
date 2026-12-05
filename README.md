@@ -2,7 +2,7 @@
 
 Hello! My name is Fábio, I am 26 years old, and I am an Electrical Engineering student at the Federal University of São João del-Rei.
 
-**Soft skills:**
+<h3> Soft skills: </h3>
 
 🗣 Proactivity
 
@@ -15,7 +15,7 @@ Hello! My name is Fábio, I am 26 years old, and I am an Electrical Engineering 
 🗣 Organization
 
 
-**Hard skills:**
+<h3> Hard skills: </h3>
 
 👨‍💻 Power Electronics
 
